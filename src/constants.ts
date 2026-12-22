@@ -1,4 +1,4 @@
-import { Code, Code2, Database, Monitor, LucideIcon } from "lucide-react"
+import { Bot, Cloud, Code, Code2, Database, Monitor, Terminal, Workflow, LucideIcon } from "lucide-react"
 import dashboardImage from "./assets/dashboard.webp"
 import ecomerceImage from "./assets/ecommerce.webp"
 import tiendaonlineImage from "./assets/tiendaonline.webp"
@@ -33,90 +33,105 @@ export interface Project {
 
 export const SKILLS: Record<string, Skill[]> = {
    es: [
-      { title: "ASP.NET", subtitle: "ESPECIALISTA BACKEND", icon: Code2 },
+      { title: "ASP.NET Core", subtitle: "ESPECIALISTA BACKEND", icon: Code2 },
+      { title: "Node.js + NestJS", subtitle: "DESARROLLO BACKEND", icon: Code },
+      { title: "React + TypeScript", subtitle: "DESARROLLO FRONTEND", icon: Monitor },
+      { title: "AWS", subtitle: "ECS, LAMBDA, SQS, S3, CLOUDWATCH", icon: Cloud },
       { title: "SQL Server / Postgres", subtitle: "BASES DE DATOS RELACIONALES", icon: Database },
-      { title: "React + TypeScript", subtitle: "EXPERTO FRONTEND", icon: Monitor },
-      { title: "NodeJs", subtitle: "EXPERTO BACKEND", icon: Code },
+      { title: "Python", subtitle: "SOLUCIONES BACKEND", icon: Terminal },
+      { title: "Azure DevOps", subtitle: "CI/CD Y ENTREGA CONTINUA", icon: Workflow },
+      { title: "Agentes de IA", subtitle: "CLAUDE CODE, CODEX, ANTIGRAVITY, OPENCODE", icon: Bot },
    ],
    en: [
-      { title: "ASP.NET", subtitle: "BACKEND SPECIALIST", icon: Code2 },
+      { title: "ASP.NET Core", subtitle: "BACKEND SPECIALIST", icon: Code2 },
+      { title: "Node.js + NestJS", subtitle: "BACKEND DEVELOPMENT", icon: Code },
+      { title: "React + TypeScript", subtitle: "FRONTEND DEVELOPMENT", icon: Monitor },
+      { title: "AWS", subtitle: "ECS, LAMBDA, SQS, S3, CLOUDWATCH", icon: Cloud },
       { title: "SQL Server / Postgres", subtitle: "RELATIONAL DATABASES", icon: Database },
-      { title: "React + TypeScript", subtitle: "FRONTEND EXPERT", icon: Monitor },
-      { title: "NodeJs", subtitle: "BACKEND EXPERT", icon: Code },
+      { title: "Python", subtitle: "BACKEND SOLUTIONS", icon: Terminal },
+      { title: "Azure DevOps", subtitle: "CI/CD AND CONTINUOUS DELIVERY", icon: Workflow },
+      { title: "AI Agents", subtitle: "CLAUDE CODE, CODEX, ANTIGRAVITY, OPENCODE", icon: Bot },
    ]
 }
 
 export const EXPERIENCE: Record<string, Experience[]> = {
    es: [
       {
-         period: "2019 — 2026",
-         role: "Líder técnico",
-         company: "Sistemas y Computadores S.A.",
-         description: "Lideré un equipo de desarrollo, implementando arquitecturas limpias y " +
-            "patrones de diseño robustos en ASP.NET Core. Optimicé bases de datos SQL Server para entornos " +
-            "de alta concurrencia y gestioné procesos de CI/CD con Azure DevOps. En el frontend, " +
-            "trabajé con React y Typescript, implementando interfaces de usuario modernas y responsivas.",
+         period: "2026 — Actualidad",
+         role: "Desarrollador Backend",
+         company: "Fundación delamujer",
+         description: "Entidad de microfinanzas: microcrédito con enfoque en mujeres de bajos ingresos.",
+         bullets: [
+            "Desarrollo servicios en .NET aplicando Arquitecturas Limpias, complementados con soluciones en Python.",
+            "Diseño e implemento soluciones en AWS con ECS, Lambda, SQS, S3, CloudWatch y End User Messaging, entre otros servicios.",
+         ],
       },
       {
-         period: "2014 — 2018",
-         role: "Ingeniero desarrollador full stack",
+         period: "2014 — 2026",
+         role: "Líder Técnico (2019 — 2026) · Desarrollador Full Stack (2014 — 2019)",
          company: "Sistemas y Computadores S.A.",
-         description: "Desarrollé aplicaciones en C# .NET Framework, participé en la creación de " +
-            "herramientas transversales para la compañía tales como: componente de cargue de archivos, componente de generación " +
-            "dinámica de formularios, oper-manager, radicación masiva por medio cargue y extracción de datos desde archivos Excel " +
-            "y construí autómatas para procesamiento en lote y transferencia de datos.",
+         description: "Proyecto Afiliaciones ARL: plataforma de afiliación a riesgos laborales.",
+         bullets: [
+            "Dirigí el desarrollo de aplicaciones empresariales con Arquitecturas Limpias y patrones de diseño, asegurando escalabilidad y mantenibilidad.",
+            "Diseñé interfaces modernas y responsivas integradas con APIs REST para el portal transaccional principal, con cerca de 60.000 usuarios.",
+            "Optimicé procesos de alta concurrencia sobre una base de cerca de 400.000 empleadores y más de 3,5 millones de trabajadores.",
+            "Implementé CI/CD en Azure DevOps, reduciendo la ventana de mantenimiento en producción de 2 horas a unos 20 minutos.",
+            "Diseñé motores de formularios web dinámicos, cargue de archivos y un sistema de afiliación masiva que procesa cerca de 20.000 afiliaciones diarias, con autómatas para procesamiento por lotes.",
+            "Creé soluciones backend de alta complejidad para la automatización de procesos internos y gestión de la operación.",
+         ],
       },
       {
-         period: "2010 — 2013",
-         role: "Ingeniero desarrollador auxiliar",
+         period: "2010 — 2014",
+         role: "Ingeniero Desarrollador Auxiliar",
          company: "Sistemas y Computadores S.A.",
-         description: "Participé en la creación de aplicaciones en VB .NET Framework, " +
-            "construyendo modelos de base de datos, analizando consultas, generando reportes " +
-            "y desarrollando interfaces de usuario con HTML, CSS, JavaScript, JQuery y Bootstrap.",
+         description: "Desarrollé aplicaciones web, diseñé modelos de base de datos, generé consultas SQL " +
+            "y reportes empresariales, e implementé interfaces de usuario con HTML, CSS, JavaScript, jQuery y Bootstrap.",
       },
       {
-         period: "2008 - 2009",
-         role: "Ingeniero desarrollador web",
+         period: "2008 — 2009",
+         role: "Ingeniero Desarrollador Web",
          company: "Systemico Software",
-         description: "Trabajé como desarrollador web en una aplicación de gestión " +
-            "documental llamada GEMAGRID, donde utilizamos plantillas CGI y " +
-            "código PERL como lenguaje lado servidor, JAVASCRIPT para " +
-            "validaciones y peticiones AJAX.",
+         description: "Mantenimiento y desarrollo de módulos para el sistema de gestión documental, " +
+            "utilizando Perl y JavaScript.",
       },
    ],
    en: [
       {
-         period: "2019 — 2026",
-         role: "Technical Lead",
-         company: "Sistemas y Computadores S.A.",
-         description: "Led a development team, implementing clean architectures and " +
-            "robust design patterns in ASP.NET Core. Optimized SQL Server databases for " +
-            "high-concurrency environments and managed CI/CD processes with Azure DevOps. " +
-            "On the frontend, worked with React and TypeScript, implementing modern and responsive user interfaces.",
+         period: "2026 — Present",
+         role: "Backend Developer",
+         company: "Fundación delamujer",
+         description: "Microfinance institution: microcredit with a focus on low-income women.",
+         bullets: [
+            "I develop .NET services applying Clean Architecture, complemented with Python solutions.",
+            "I design and implement AWS solutions with ECS, Lambda, SQS, S3, CloudWatch, and End User Messaging, among other services.",
+         ],
       },
       {
-         period: "2014 — 2018",
-         role: "Senior Software Engineer",
+         period: "2014 — 2026",
+         role: "Technical Lead (2019 — 2026) · Full Stack Developer (2014 — 2019)",
          company: "Sistemas y Computadores S.A.",
-         description: "Developed applications in C# .NET Framework, participated in creating " +
-            "cross-cutting tools for the company, such as: file upload component, dynamic form generation " +
-            "component, oper-manager, mass filing through loading and data extraction from Excel files, " +
-            "and built automata for batch processing and data transfer.",
+         description: "ARL Affiliations Project: occupational risk insurance enrollment platform.",
+         bullets: [
+            "Led the development of enterprise applications with Clean Architecture and design patterns, ensuring scalability and maintainability.",
+            "Designed modern, responsive interfaces integrated with REST APIs for the main transactional portal, with about 60,000 users.",
+            "Optimized high-concurrency processes over a base of about 400,000 employers and more than 3.5 million workers.",
+            "Implemented CI/CD in Azure DevOps, reducing the production maintenance window from 2 hours to about 20 minutes.",
+            "Designed dynamic web form engines, file uploads, and a bulk enrollment system that processes about 20,000 enrollments a day, with automated batch processing.",
+            "Created highly complex backend solutions to automate internal processes and manage operations.",
+         ],
       },
       {
-         period: "2010 — 2013",
-         role: "Junior Software Engineer",
+         period: "2010 — 2014",
+         role: "Assistant Development Engineer",
          company: "Sistemas y Computadores S.A.",
-         description: "Participated in the creation of applications in VB .NET Framework, " +
-            "building database models, analyzing queries, generating reports, and developing " +
-            "user interfaces with HTML, CSS, JavaScript, jQuery, and Bootstrap.",
+         description: "Developed web applications, designed database models, wrote SQL queries and business reports, " +
+            "and implemented user interfaces with HTML, CSS, JavaScript, jQuery, and Bootstrap.",
       },
       {
-         period: "2008 - 2009",
+         period: "2008 — 2009",
          role: "Web Developer",
          company: "Systemico Software",
-         description: "Worked as a web developer on a document management application called GEMAGRID, " +
-            "using CGI templates and Perl as the server-side language, JavaScript for validations and AJAX requests.",
+         description: "Maintained and developed modules for the document management system, using Perl and JavaScript.",
       },
    ]
 }
@@ -127,8 +142,8 @@ export const PROJECTS: Record<string, Project[]> = {
          title: "Proyecto de Afiliaciones ARL",
          description: "Mi experiencia como Líder Técnico en Sistemas y Computadores S.A. para el proyecto de ARL, " +
             "me permitió diseñar APIs con arquitecturas limpias, garantizando la integridad de datos en procesos de alta criticidad. " +
-            "Gracias a la implementación de patrones robustos y optimización en los procesos, logramos sistemas altamente afinados para soportar " +
-            "la concurrencia masiva exigida por el sector de riesgos laborales.",
+            "La plataforma atiende a cerca de 60.000 usuarios, con una base de cerca de 400.000 empleadores y más de 3,5 millones de trabajadores, " +
+            "y procesa cerca de 20.000 afiliaciones masivas diarias.",
          image: dashboardImage,
          tags: ["ASP.NET", "SQL SERVER", "Clean Architecture"],
          links: { noLink: "#" },
@@ -165,8 +180,8 @@ export const PROJECTS: Record<string, Project[]> = {
          title: "ARL Affiliations Project",
          description: "My experience as Technical Lead at Sistemas y Computadores S.A. for the ARL project " +
             "allowed me to design APIs with clean architectures, ensuring data integrity in high-criticality processes. " +
-            "Thanks to the implementation of robust patterns and process optimization, we achieved highly tuned systems " +
-            "to support the massive concurrency required by the occupational risk sector.",
+            "The platform serves about 60,000 users, over a base of about 400,000 employers and more than 3.5 million workers, " +
+            "and processes about 20,000 bulk enrollments a day.",
          image: dashboardImage,
          tags: ["ASP.NET", "SQL SERVER", "Clean Architecture"],
          links: { noLink: "#" },
@@ -208,8 +223,8 @@ export const TRANSLATIONS = {
       ],
       hero: {
          available: "Disponible",
-         title: "Ingeniero de Sistemas & Full Stack Developer",
-         description: "Experto en el desarrollo de software escalable utilizando ASP.NET, React y TypeScript. Especialista en Clean Architecture (DDD) y patrones de diseño robustos.",
+         title: "Líder Técnico Full Stack",
+         description: "Ingeniero de Sistemas con más de 15 años de experiencia en desarrollo de software, 6 de ellos como Líder Técnico. Especialista en aplicaciones escalables con .NET, Node.js, React y AWS, Arquitecturas Limpias y patrones de diseño, con enfoque en la alta productividad mediante agentes de IA.",
          viewProjects: "Ver Proyectos",
          contact: "Contactar",
       },
@@ -254,8 +269,8 @@ export const TRANSLATIONS = {
       ],
       hero: {
          available: "Available",
-         title: "Systems Engineer & Full Stack Developer",
-         description: "Expert in developing scalable software using ASP.NET, React, and TypeScript. Specialist in Clean Architecture (DDD) and robust design patterns.",
+         title: "Full Stack Technical Lead",
+         description: "Systems Engineer with more than 15 years of experience in software development, 6 of them as Technical Lead. Specialist in scalable applications with .NET, Node.js, React, and AWS, Clean Architecture, and design patterns, with a focus on high productivity through AI agents.",
          viewProjects: "View Projects",
          contact: "Contact Me",
       },
