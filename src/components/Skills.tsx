@@ -43,34 +43,30 @@ export const Skills = () => {
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
-                  className="flex items-start gap-6 p-8 rounded-2xl bg-primary/5 border border-primary/20"
+                  className="grid grid-cols-[auto_1fr] content-start items-center lg:items-start gap-4 lg:gap-x-6 lg:gap-y-1 p-6 lg:p-8 rounded-2xl bg-primary/5 border border-primary/20"
                >
-                  <div className="size-16 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
-                     <DraftingCompass className="text-primary size-8" />
+                  <div className="lg:row-span-2 size-12 lg:size-16 rounded-full bg-primary/20 flex items-center justify-center">
+                     <DraftingCompass className="size-6 lg:size-8 text-primary" />
                   </div>
-                  <div>
-                     <h4 className="text-xl font-bold mb-1">{t.cleanArch.title}</h4>
-                     <p className="text-slate-400 text-sm">
-                        {t.cleanArch.description}
-                     </p>
-                  </div>
+                  <h4 className="text-xl font-bold">{t.cleanArch.title}</h4>
+                  <p className="col-span-2 lg:col-span-1 lg:col-start-2 text-slate-400 text-sm leading-relaxed">
+                     {t.cleanArch.description}
+                  </p>
                </motion.div>
 
                <motion.div
                   initial={{ opacity: 0, x: 20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
-                  className="flex items-start gap-6 p-8 rounded-2xl bg-primary/5 border border-primary/20"
+                  className="grid grid-cols-[auto_1fr] content-start items-center lg:items-start gap-4 lg:gap-x-6 lg:gap-y-1 p-6 lg:p-8 rounded-2xl bg-primary/5 border border-primary/20"
                >
-                  <div className="size-16 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
-                     <Network className="text-primary size-8" />
+                  <div className="lg:row-span-2 size-12 lg:size-16 rounded-full bg-primary/20 flex items-center justify-center">
+                     <Network className="size-6 lg:size-8 text-primary" />
                   </div>
-                  <div>
-                     <h4 className="text-xl font-bold mb-1">{t.patterns.title}</h4>
-                     <p className="text-slate-400 text-sm">
-                        {t.patterns.description}
-                     </p>
-                  </div>
+                  <h4 className="text-xl font-bold">{t.patterns.title}</h4>
+                  <p className="col-span-2 lg:col-span-1 lg:col-start-2 text-slate-400 text-sm leading-relaxed">
+                     {t.patterns.description}
+                  </p>
                </motion.div>
             </div>
          </div>
