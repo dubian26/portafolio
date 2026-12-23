@@ -29,11 +29,11 @@ export const Skills = () => {
                      whileInView={{ opacity: 1, y: 0 }}
                      viewport={{ once: true }}
                      transition={{ delay: index * 0.1 }}
-                     className="p-6 rounded-2xl bg-slate-800/50 border border-slate-700 hover:border-primary/50 transition-all group cursor-default"
+                     className="p-4 sm:p-6 rounded-2xl bg-slate-800/50 border border-slate-700 hover:border-primary/50 transition-all group cursor-default"
                   >
                      <skill.icon className="size-10 text-primary mb-4 block group-hover:scale-110 transition-transform" />
                      <h4 className="font-bold text-lg">{skill.title}</h4>
-                     <p className="text-[10px] text-slate-500 mt-1 uppercase font-bold tracking-wider">{skill.subtitle}</p>
+                     <p className="text-xs text-slate-500 mt-1 uppercase font-bold tracking-wide wrap-anywhere">{skill.subtitle}</p>
                   </motion.div>
                ))}
             </div>

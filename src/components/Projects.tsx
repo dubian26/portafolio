@@ -50,7 +50,7 @@ export const Projects = () => {
                               {project.tags.map((tag) => (
                                  <span
                                     key={tag}
-                                    className="px-2.5 py-1 bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-wider rounded"
+                                    className="px-2.5 py-1 bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider rounded"
                                  >
                                     {tag}
                                  </span>
