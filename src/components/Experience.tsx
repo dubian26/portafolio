@@ -12,7 +12,7 @@ export const Experience = () => {
          <h2 className="text-primary font-bold text-sm tracking-widest uppercase mb-3">{t.tag}</h2>
          <h3 className="text-4xl font-black mb-16">{t.title}</h3>
 
-         <div className="relative space-y-12">
+         <div className="relative space-y-6 sm:space-y-12">
             <div className="absolute left-0 sm:left-1/2 top-0 bottom-0 w-0.5 bg-slate-800 transform -translate-x-1/2 hidden sm:block"></div>
 
             {experienceList.map((item, index) => (
@@ -46,7 +46,7 @@ export const Experience = () => {
                         </ul>
                      )}
                   </div>
-                  <div className="w-full sm:w-[45%] py-4 sm:py-0"></div>
+                  <div className="hidden sm:block sm:w-[45%]"></div>
                </motion.div>
             ))}
          </div>
