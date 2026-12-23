@@ -33,7 +33,7 @@ export const ContactCTA = () => {
                   {t.title}
                </p>
 
-               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
+               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2 gap-4 w-full">
                   <motion.a
                      whileHover={{ scale: 1.02 }}
                      whileTap={{ scale: 0.98 }}
@@ -58,7 +58,7 @@ export const ContactCTA = () => {
                      whileTap={{ scale: 0.98 }}
                      href={cvFile}
                      download={`CV-Dubian-Sepulveda-${language.toUpperCase()}.pdf`}
-                     className="sm:col-span-2 px-8 py-4 bg-background-dark/20 text-background-dark border-2 border-background-dark/20 font-black rounded-xl hover:bg-background-dark/30 transition-all flex items-center justify-center gap-3 text-center"
+                     className="sm:col-span-2 md:col-span-1 lg:col-span-2 px-8 py-4 bg-background-dark/20 text-background-dark border-2 border-background-dark/20 font-black rounded-xl hover:bg-background-dark/30 transition-all flex items-center justify-center gap-3 text-center"
                   >
                      <Download size={22} />
                      <span className="text-lg">{t.downloadCV}</span>
