@@ -17,15 +17,15 @@ export const ContactCTA = () => {
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="flex items-start md:items-center flex-wrap md:flex-nowrap max-w-5xl mx-auto bg-primary shadow-lg shadow-primary/20 rounded-3xl p-8 relative z-10"
+            className="flex items-start md:items-center flex-wrap md:flex-nowrap max-w-5xl mx-auto bg-primary shadow-lg shadow-primary/20 rounded-3xl p-4 sm:p-8 relative z-10"
          >
             <div className="flex justify-center items-center shrink-0 grow gap-3 sm:gap-6">
                <img
                   src={personaje} alt="personaje"
-                  className="size-72 object-cover border-6 border-white rounded-3xl"
+                  className="size-72 max-w-full object-cover border-6 border-white rounded-3xl"
                />
             </div>
-            <div className="p-6 text-center grow">
+            <div className="p-4 sm:p-6 text-center grow">
                <h3 className="text-background-dark text-3xl md:text-4xl font-black mb-6 leading-tight">
                   {t.tag}
                </h3>
@@ -33,12 +33,12 @@ export const ContactCTA = () => {
                   {t.title}
                </p>
 
-               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
+               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2 gap-4 w-full">
                   <motion.a
                      whileHover={{ scale: 1.02 }}
                      whileTap={{ scale: 0.98 }}
                      href="mailto:dubian26@gmail.com"
-                     className="px-6 py-4 bg-background-dark/20 text-background-dark border-2 border-background-dark/20 font-black rounded-xl hover:bg-background-dark/30 transition-all flex flex-col items-center justify-center text-center"
+                     className="px-4 sm:px-6 py-4 bg-background-dark/20 text-background-dark border-2 border-background-dark/20 font-black rounded-xl hover:bg-background-dark/30 transition-all flex flex-col items-center justify-center text-center"
                   >
                      <span className="text-xs opacity-70 uppercase tracking-wider">{t.sendEmail}</span>
                      <span className="text-lg">dubian26@gmail.com</span>
@@ -58,7 +58,7 @@ export const ContactCTA = () => {
                      whileTap={{ scale: 0.98 }}
                      href={cvFile}
                      download={`CV-Dubian-Sepulveda-${language.toUpperCase()}.pdf`}
-                     className="sm:col-span-2 px-8 py-4 bg-background-dark/20 text-background-dark border-2 border-background-dark/20 font-black rounded-xl hover:bg-background-dark/30 transition-all flex items-center justify-center gap-3 text-center"
+                     className="sm:col-span-2 md:col-span-1 lg:col-span-2 px-8 py-4 bg-background-dark/20 text-background-dark border-2 border-background-dark/20 font-black rounded-xl hover:bg-background-dark/30 transition-all flex items-center justify-center gap-3 text-center"
                   >
                      <Download size={22} />
                      <span className="text-lg">{t.downloadCV}</span>

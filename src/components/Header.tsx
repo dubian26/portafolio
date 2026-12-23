@@ -18,17 +18,17 @@ export const Header = () => {
                      <Terminal className="text-primary size-6" />
                   </a>
                </div>
-               <h2 className="text-xl font-bold tracking-tight hidden sm:block">
+               <h2 className="text-xl font-bold tracking-tight hidden sm:block md:hidden xl:block">
                   Dubian <span className="text-primary">Sepulveda</span>
                </h2>
             </div>
 
-            <nav className="hidden md:flex items-center gap-6">
+            <nav className="hidden md:flex items-center gap-4 lg:gap-6">
                {
                   t.nav.map((item) => (
                      <a
                         key={item.id} href={`#${item.id}`}
-                        className="text-md font-medium nav-link hover:text-primary hover:underline transition-colors"
+                        className="text-sm lg:text-base font-medium whitespace-nowrap nav-link hover:text-primary hover:underline transition-colors"
                      >
                         {item.name}
                      </a>
@@ -76,7 +76,7 @@ export const Header = () => {
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                   href="#contact"
-                  className="bg-primary hover:bg-primary/90 text-background-dark px-6 py-2.5 rounded-lg text-sm font-bold transition-all shadow-lg shadow-primary/20"
+                  className="bg-primary hover:bg-primary/90 text-background-dark px-6 py-2.5 rounded-lg text-sm font-bold whitespace-nowrap transition-all shadow-lg shadow-primary/20"
                >
                   {t.hero.contact}
                </motion.a>
