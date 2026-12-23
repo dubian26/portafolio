@@ -60,7 +60,7 @@ export const EXPERIENCE: Record<string, Experience[]> = {
          period: "2026 — Actualidad",
          role: "Desarrollador Backend",
          company: "Fundación delamujer",
-         description: "Entidad de microfinanzas: microcrédito con enfoque en mujeres de bajos ingresos.",
+         description: "Entidad financiera especializada en microcrédito para emprendedores y microempresarios.",
          bullets: [
             "Desarrollo servicios en .NET aplicando Arquitecturas Limpias, complementados con soluciones en Python.",
             "Diseño e implemento soluciones en AWS con ECS, Lambda, SQS, S3, CloudWatch y End User Messaging, entre otros servicios.",
@@ -100,7 +100,7 @@ export const EXPERIENCE: Record<string, Experience[]> = {
          period: "2026 — Present",
          role: "Backend Developer",
          company: "Fundación delamujer",
-         description: "Microfinance institution: microcredit with a focus on low-income women.",
+         description: "Financial institution specializing in microcredit for entrepreneurs and small business owners.",
          bullets: [
             "I develop .NET services applying Clean Architecture, complemented with Python solutions.",
             "I design and implement AWS solutions with ECS, Lambda, SQS, S3, CloudWatch, and End User Messaging, among other services.",
